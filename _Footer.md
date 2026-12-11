@@ -1,1 +1,1 @@
-Built from [`docs/`](https://github.com/jerealeksanteri/skilta-piikki/tree/main/docs) at [`1ea48a4`](https://github.com/jerealeksanteri/skilta-piikki/commit/1ea48a4aa470eb70e35e1f9f7bee62c624396eeb). Edit the pages there: changes made in the wiki are overwritten on the next push to `main`.
+Built from [`docs/`](https://github.com/jerealeksanteri/skilta-piikki/tree/main/docs) at [`f911c31`](https://github.com/jerealeksanteri/skilta-piikki/commit/f911c311bcbb3370fec81cc5500c83e65e3578ec). Edit the pages there: changes made in the wiki are overwritten on the next push to `main`.
